@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-labelledby="t d">
+  <title id="t">Nedim Khalfallah</title>
+  <desc id="d">PhD researcher in AI security, O-RAN and 6G, and federated learning.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1D3A"/>
+      <stop offset="1" stop-color="#10264A"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0B1D3A" stop-opacity="1"/>
+      <stop offset="0.68" stop-color="#0B1D3A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="240" rx="10" fill="url(#bg)"/>
+
+  <!-- network motif: edge sites, RIC and aggregator -->
+  <g stroke="#2F5D8C" stroke-width="1.2" fill="none" opacity="0.85">
+    <path d="M760 60 L880 110 L1010 70 L1120 120"/>
+    <path d="M880 110 L930 185 L1060 170 L1120 120"/>
+    <path d="M760 60 L800 160 L930 185"/>
+    <path d="M1010 70 L1060 170"/>
+    <path d="M800 160 L880 110"/>
+  </g>
+  <g stroke="#5AA9E6" stroke-width="1.4" fill="none" stroke-dasharray="3 5" opacity="0.7">
+    <path d="M880 110 L1060 170"/>
+  </g>
+  <g fill="#0B1D3A" stroke="#5AA9E6" stroke-width="1.6">
+    <circle cx="760" cy="60" r="5"/>
+    <circle cx="800" cy="160" r="5"/>
+    <circle cx="1010" cy="70" r="5"/>
+    <circle cx="930" cy="185" r="5"/>
+    <circle cx="1120" cy="120" r="5"/>
+  </g>
+  <g fill="#5AA9E6">
+    <circle cx="880" cy="110" r="7"/>
+    <circle cx="1060" cy="170" r="7"/>
+  </g>
+  <rect width="1200" height="240" rx="10" fill="url(#fade)"/>
+
+  <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+    <text x="64" y="100" fill="#E6EDF5" font-size="58" font-weight="600" letter-spacing="0.5">Nedim Khalfallah</text>
+    <rect x="66" y="124" width="56" height="2" fill="#5AA9E6"/>
+    <text x="64" y="168" fill="#9FB3C8" font-size="26" letter-spacing="0.3">AI security  ·  O-RAN / 6G  ·  Federated learning</text>
+    <text x="64" y="206" fill="#6F87A3" font-size="21" letter-spacing="0.3">PhD researcher, ENSI  —  Teaching Assistant, MedTech (SMU)</text>
+  </g>
+</svg>
