@@ -38,7 +38,7 @@ UPDC detects federated-learning clients that deviate from the protocol, using ne
 
 **Pulse: hybrid intrusion detection and prevention** · capstone, WeMake3D, 2026<br>
 A two-stage NIDS/HIDS pipeline over MQTT, with a stacked ensemble (Random Forest, XGBoost and TabNet, combined by a LightGBM meta-learner) reaching 88% F1. A multi-tenant NestJS/PostgreSQL backend isolates tenants with row-level security, and a Next.js dashboard shows live alerts with GeoIP and AlienVault OTX enrichment. It ran in production for two months.<br>
-[`site`](https://mediterasec.vercel.app) · [`site source`](https://github.com/nedim-khalfallah/mediterasec)
+[`site`](https://mediterasec.com) · [`site source`](https://github.com/nedim-khalfallah/mediterasec)
 
 **SmartIDS: real-time network intrusion detection**<br>
 Live packet capture with Scapy, extraction of the 41 NSL-KDD features per connection, and normal/malicious classification by a neural network (96.5% accuracy) or XGBoost (91.8%) on the NSL-KDD test set. Models can be switched at runtime from a Next.js dashboard.<br>
@@ -47,11 +47,18 @@ Live packet capture with Scapy, extraction of the 41 NSL-KDD features per connec
 **LLM guardrails for agent endpoints** · AI Security Engineer intern, CrossRealms International, 2025<br>
 A guardrail pipeline (Python, FastAPI, Guardrails, Azure OpenAI) that blocks prompt injection, command execution and PII leakage, aligned with HIPAA security requirements, with VirusTotal checks for browser and sandbox agents.
 
+<details>
+<summary><b>More projects</b></summary>
+<br>
+
 **FlowX: demand forecasting and workforce planning** · team of 6, Scrum Master<br>
 Store- and product-level sales forecasting (Random Forest, XGBoost) served by a Flask API into a Next.js/Supabase dashboard for inventory and shift planning.<br>
 [`code`](https://github.com/nedim-khalfallah/flowx-dashboard)
 
-Also: [message-queue microservices with RabbitMQ and Docker](https://github.com/nedim-khalfallah/retro_games_catalog) · Marlin firmware auto-builder (Python, Qt) at WeMake3D, 2024
+**Firmware auto-builder** · Software Developer intern, WeMake3D, 2024<br>
+A Python/Qt tool that automates Marlin firmware configuration for 3D printers through JSON-schema pipelines.
+
+</details>
 
 ---
 
