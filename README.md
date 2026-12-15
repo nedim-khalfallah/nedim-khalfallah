@@ -9,7 +9,7 @@ I am a PhD researcher at ENSI working on **trust and security in distributed mul
 My research asks what a network operator can verify about distributed learning from the network alone: which clients deviate from the protocol, and whether claimed training work was physically possible. Alongside it, I build intrusion detection systems and LLM security tooling that run outside the lab.
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--4336--4254-1F4E8C?style=flat-square&labelColor=0B1D3A&logo=orcid&logoColor=E6EDF5)](https://orcid.org/0009-0009-4336-4254)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-nediem--khalfallah-1F4E8C?style=flat-square&labelColor=0B1D3A&logo=linkedin&logoColor=E6EDF5)](https://www.linkedin.com/in/nediem-khalfallah)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nedim--khalfallah-1F4E8C?style=flat-square&labelColor=0B1D3A&logo=linkedin&logoColor=E6EDF5)](https://www.linkedin.com/in/nedim-khalfallah)
 [![Email](https://img.shields.io/badge/Email-nedim.khalfallah.nk%40gmail.com-1F4E8C?style=flat-square&labelColor=0B1D3A&logo=gmail&logoColor=E6EDF5)](mailto:nedim.khalfallah.nk@gmail.com)
 
 ### Research interests
