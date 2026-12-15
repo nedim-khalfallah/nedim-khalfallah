@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-labelledby="t d">
+  <title id="t">LLM guardrails</title>
+  <desc id="d">LLM guardrails: blocks prompt injection, command execution and PII leakage for agent endpoints. Illustration: a heraldic shield; arrows fly at it and are deflected.</desc>
+  <defs>
+    <radialGradient id="vig" cx="50%" cy="45%" r="80%"><stop offset="0.55" stop-color="#F4EBD8"/><stop offset="1" stop-color="#D9C49C"/></radialGradient>
+    <filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="8"/><feColorMatrix values="0 0 0 0 0.42  0 0 0 0 0.32  0 0 0 0 0.18  0 0 0 0.10 0"/></filter>
+    <g id="arrow" stroke="#4A3A26" stroke-width="1.8" fill="#4A3A26"><path d="M-30 0 H0" fill="none"/><path d="M0 0 L-8 -4 L-8 4 Z"/><path d="M-30 0 L-36 -5 M-30 0 L-36 5 M-26 0 L-32 -5 M-26 0 L-32 5" fill="none" stroke="#8C3B33"/></g>
+    <filter id="edgeRough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="6" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="14" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation="1.6"/></filter>
+    <mask id="deckle"><rect x="6" y="6" width="388" height="288" rx="8" fill="#fff" filter="url(#edgeRough)"/></mask>
+  </defs>
+  <g mask="url(#deckle)">
+  <rect width="400" height="300" rx="6" fill="url(#vig)"/>
+  <rect width="400" height="300" rx="6" filter="url(#paper)"/>
+  <rect x="18" y="18" width="364" height="264" fill="none" stroke="#B08D57" stroke-width="0.7"/>
+  <g font-family="'Palatino Linotype','Book Antiqua',Palatino,Georgia,serif">
+    <text x="30" y="64" font-size="40" fill="#2E2419">Guardrails</text>
+    <text x="30" y="92" font-size="16" font-style="italic" fill="#4A3A26">no injected word shall pass</text>
+    <text x="30" y="116" font-size="14" letter-spacing="1.5" font-variant="small-caps" fill="#3E5C4A">LLM security · CrossRealms</text>
+    <text x="30" y="276" font-size="13" letter-spacing="1" font-variant="small-caps" fill="#6B5537">injection · command exec · PII leakage</text>
+  </g>
+
+  <!-- escutcheon -->
+  <g transform="translate(296 196)">
+    <clipPath id="shield"><path d="M-40 -56 H40 V0 C40 32 18 50 0 60 C-18 50 -40 32 -40 0 Z"/></clipPath>
+    <path d="M-40 -56 H40 V0 C40 32 18 50 0 60 C-18 50 -40 32 -40 0 Z" fill="#3E5C4A" stroke="#B08D57" stroke-width="3"/>
+    <path d="M-40 14 L0 -22 L40 14 V28 L0 -8 L-40 28 Z" fill="#B08D57" clip-path="url(#shield)"/>
+    <circle cx="0" cy="26" r="7" fill="#E9DFC6"/>
+    <path d="M-40 -56 H40 V0 C40 32 18 50 0 60 C-18 50 -40 32 -40 0 Z" fill="none" stroke="#F1DCA7" stroke-width="3" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.9;0;0;0.9;0;0" keyTimes="0;0.28;0.32;0.42;0.68;0.72;0.82;1" dur="7s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- arrows: fly in, glance off -->
+  <use href="#arrow">
+    <animateMotion path="M30 170 L250 178 L200 136" keyPoints="0;0.8;1;1" keyTimes="0;0.32;0.45;1" calcMode="linear" rotate="auto" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;1;0;0" keyTimes="0;0.32;0.4;0.46;1" dur="7s" repeatCount="indefinite"/>
+  </use>
+  <use href="#arrow">
+    <animateMotion path="M30 226 L252 214 L210 246" keyPoints="0;0;0.8;1;1" keyTimes="0;0.4;0.72;0.85;1" calcMode="linear" rotate="auto" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4;0.42;0.78;0.86;1" dur="7s" repeatCount="indefinite"/>
+  </use>
+</g>
+</svg>

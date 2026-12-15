@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+  <title id="t">Chapter I: Research</title>
+  <desc id="d">A painted night scene: an observatory tower on a hill under a sky where stars are joined by faint lines into a constellation of federated nodes. One star blinks red and its line fades. A shooting star crosses the sky. Title: I. Research.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1024"/><stop offset="0.55" stop-color="#1C2546"/><stop offset="0.85" stop-color="#3B3F66"/><stop offset="1" stop-color="#5D5577"/></linearGradient>
+    <linearGradient id="aur" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5FBFA0" stop-opacity="0"/><stop offset="0.4" stop-color="#5FBFA0" stop-opacity="0.35"/><stop offset="0.7" stop-color="#7C8FD6" stop-opacity="0.25"/><stop offset="1" stop-color="#7C8FD6" stop-opacity="0"/></linearGradient>
+    <radialGradient id="moon"><stop offset="0" stop-color="#FFF6DE"/><stop offset="0.25" stop-color="#F3E6C3" stop-opacity="0.9"/><stop offset="0.4" stop-color="#F3E6C3" stop-opacity="0.15"/><stop offset="1" stop-color="#F3E6C3" stop-opacity="0"/></radialGradient>
+    <radialGradient id="lamp"><stop offset="0" stop-color="#FFE3A0"/><stop offset="0.35" stop-color="#FFC56A" stop-opacity="0.6"/><stop offset="1" stop-color="#FFC56A" stop-opacity="0"/></radialGradient>
+    <filter id="brush" x="-5%" y="-10%" width="110%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/></filter>
+    <filter id="blur" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0.2  0 0 0 0 0.15  0 0 0 0 0.1  0 0 0 0.08 0"/></filter>
+    <filter id="edgeRough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="3" seed="5" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="26" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation="4"/></filter>
+    <mask id="deckle"><rect x="20" y="20" width="1160" height="260" rx="14" fill="#fff" filter="url(#edgeRough)"/></mask>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/><feFlood flood-color="#060914" flood-opacity="0.8"/><feComposite in2="b" operator="in" result="s"/><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <g mask="url(#deckle)">
+    <rect width="1200" height="300" fill="url(#sky)"/>
+    <path d="M300 120 C500 60 760 140 1000 70 L1000 110 C760 180 500 100 300 160 Z" fill="url(#aur)" filter="url(#blur)">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="14s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="1080" cy="70" r="60" fill="url(#moon)"/>
+
+    <!-- dust stars -->
+    <g fill="#E9E3FF" opacity="0.7">
+      <circle cx="60" cy="50" r="0.9"/><circle cx="140" cy="96" r="0.8"/><circle cx="220" cy="40" r="1"/><circle cx="420" cy="34" r="0.8"/><circle cx="470" cy="150" r="0.7"/>
+      <circle cx="560" cy="60" r="0.9"/><circle cx="880" cy="40" r="0.8"/><circle cx="950" cy="130" r="0.9"/><circle cx="1160" cy="150" r="0.8"/><circle cx="330" cy="70" r="0.7"/>
+    </g>
+
+    <!-- constellation of federated nodes -->
+    <g stroke="#B9C3F0" stroke-width="0.9" opacity="0.55" fill="none">
+      <path d="M520 110 L610 70 L700 118 L780 80 M610 70 L640 150 L700 118 M640 150 L560 170"/>
+      <path d="M780 80 L840 150"><animate attributeName="opacity" values="1;1;0.05;0.05;1" keyTimes="0;0.45;0.55;0.9;1" dur="10s" repeatCount="indefinite"/></path>
+    </g>
+    <g fill="#F5F0FF">
+      <circle cx="520" cy="110" r="2.4"><animate attributeName="r" values="2.4;3.2;2.4" dur="4s" repeatCount="indefinite"/></circle>
+      <circle cx="610" cy="70" r="3"><animate attributeName="r" values="3;2.2;3" dur="5s" repeatCount="indefinite"/></circle>
+      <circle cx="700" cy="118" r="2.4"/><circle cx="780" cy="80" r="2.8"><animate attributeName="r" values="2.8;3.6;2.8" dur="3.5s" repeatCount="indefinite"/></circle>
+      <circle cx="640" cy="150" r="2.2"/><circle cx="560" cy="170" r="2"/>
+      <circle cx="840" cy="150" r="2.6"><animate attributeName="fill" values="#F5F0FF;#F5F0FF;#FF7A63;#FF7A63;#F5F0FF" keyTimes="0;0.4;0.45;0.9;1" dur="10s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- shooting star -->
+    <path d="M0 0 L-70 -18" stroke="#FFF6DE" stroke-width="1.6" stroke-linecap="round" opacity="0">
+      <animateMotion path="M300 40 L120 110" dur="11s" keyPoints="0;0;1;1" keyTimes="0;0.7;0.76;1" calcMode="linear" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.7;0.72;0.76;1" dur="11s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- hills -->
+    <path filter="url(#brush)" fill="#2C2B4A" d="M-20 236 L100 210 L220 228 L340 196 L460 222 L600 204 L760 228 L900 206 L1040 224 L1220 208 V320 H-20 Z"/>
+    <rect y="232" width="1200" height="30" fill="#8C86B0" opacity="0.18" filter="url(#blur)"/>
+    <path filter="url(#brush)" fill="#151427" d="M-20 300 V262 Q120 236 240 250 Q330 214 380 190 Q430 214 500 250 Q700 262 900 250 Q1060 240 1220 256 V300 Z"/>
+
+    <!-- observatory -->
+    <g fill="#0F0E1E">
+      <path d="M362 194 V120 H398 V194 Z"/>
+      <path d="M356 122 A24 24 0 0 1 404 122 Z"/>
+      <path d="M380 104 L418 84 L420 90 L384 110 Z"/>
+    </g>
+    <rect x="376" y="140" width="6" height="10" fill="#FFC56A"><animate attributeName="opacity" values="1;0.7;1" dur="3s" repeatCount="indefinite"/></rect>
+    <circle cx="379" cy="145" r="14" fill="url(#lamp)"/>
+
+    <rect width="1200" height="300" filter="url(#grain)"/>
+    <g font-family="'Palatino Linotype','Book Antiqua',Palatino,Georgia,serif" filter="url(#glow)">
+      <text x="72" y="96" font-size="18" letter-spacing="6" fill="#E8C17A" font-variant="small-caps">Chapter I</text>
+      <text x="70" y="146" font-size="52" fill="#F4EEFF">Research</text>
+      <text x="72" y="178" font-size="18" font-style="italic" fill="#D6D2EE">what a network can prove about those who learn on it</text>
+    </g>
+  </g>
+</svg>

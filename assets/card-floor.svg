@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380" role="img" aria-labelledby="t d">
+  <title id="t">FLOOR</title>
+  <desc id="d">FLOOR: passive timing bounds on claimed training work at AI-RAN edge sites, under review at IEEE Networking Letters. Illustration: an hourglass runs out before the claimed work could be done, and the claim is sealed as denied.</desc>
+  <defs>
+    <radialGradient id="vig" cx="50%" cy="45%" r="80%"><stop offset="0.55" stop-color="#F4EBD8"/><stop offset="1" stop-color="#D9C49C"/></radialGradient>
+    <filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 0.42  0 0 0 0 0.32  0 0 0 0 0.18  0 0 0 0.10 0"/></filter>
+    <clipPath id="top"><path d="M-34 -62 H34 C34 -30 6 -12 0 0 C-6 -12 -34 -30 -34 -62 Z"/></clipPath>
+    <clipPath id="bot"><path d="M-34 62 H34 C34 30 6 12 0 0 C-6 12 -34 30 -34 62 Z"/></clipPath>
+    <filter id="edgeRough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="6" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="14" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation="1.6"/></filter>
+    <mask id="deckle"><rect x="6" y="6" width="588" height="368" rx="8" fill="#fff" filter="url(#edgeRough)"/></mask>
+  </defs>
+  <g mask="url(#deckle)">
+  <rect width="600" height="380" rx="6" fill="url(#vig)"/>
+  <rect width="600" height="380" rx="6" filter="url(#paper)"/>
+  <rect x="18" y="18" width="564" height="344" fill="none" stroke="#8A6F47" stroke-width="0.5"/>
+
+  <g font-family="'Palatino Linotype','Book Antiqua',Palatino,'URW Palladio L',Georgia,serif">
+    <text x="44" y="64" font-size="15" letter-spacing="3" fill="#8C3B33" font-variant="small-caps">Folio I · Research</text>
+    <text x="42" y="112" font-size="48" fill="#2E2419">FLOOR</text>
+    <text x="44" y="146" font-size="20" font-style="italic" fill="#4A3A26">Was that training work even possible?</text>
+    <text x="44" y="176" font-size="15" letter-spacing="1.5" fill="#3E5C4A" font-variant="small-caps">IEEE Networking Letters · under review</text>
+    <path d="M44 194 H330" stroke="#B08D57" stroke-width="1"/>
+    <text x="44" y="234" font-size="17" fill="#4A3A26">A tenant claims a round of training.</text>
+    <text x="44" y="260" font-size="17" fill="#4A3A26">The operator watches only the clock</text>
+    <text x="44" y="286" font-size="17" fill="#4A3A26">and the labels on the wire.</text>
+    <text x="44" y="320" font-size="17" font-style="italic" fill="#8C3B33">If the hours could not hold it, it is denied.</text>
+  </g>
+
+  <!-- hourglass -->
+  <g transform="translate(468 196)">
+    <g>
+      <path d="M-46 -72 H46 M-46 72 H46" stroke="#4A3A26" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-40 -72 V72 M40 -72 V72" stroke="#6B5537" stroke-width="2.4"/>
+      <path d="M-34 -62 H34 C34 -30 6 -12 0 0 C6 12 34 30 34 62 H-34 C-34 30 -6 12 0 0 C-6 -12 -34 -30 -34 -62 Z" fill="#FBF6EA" fill-opacity="0.6" stroke="#6B5537" stroke-width="1.6"/>
+      <g clip-path="url(#top)"><rect x="-40" y="-62" width="80" height="62" fill="#C9A15E">
+        <animate attributeName="y" values="-62;-62;0;0" keyTimes="0;0.05;0.7;1" dur="10s" repeatCount="indefinite"/></rect></g>
+      <g clip-path="url(#bot)"><rect x="-40" y="62" width="80" height="62" fill="#C9A15E">
+        <animate attributeName="y" values="62;62;12;12" keyTimes="0;0.05;0.7;1" dur="10s" repeatCount="indefinite"/></rect></g>
+      <line x1="0" y1="0" x2="0" y2="58" stroke="#C9A15E" stroke-width="1.6">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.68;0.7;1" dur="10s" repeatCount="indefinite"/></line>
+    </g>
+  </g>
+
+  <!-- wax seal: denied -->
+  <g opacity="0">
+    <g transform="translate(468 300) rotate(-10)">
+      <path d="M0 -34 C14 -36 25 -27 31 -13 C38 0 34 16 25 25 C14 36 -7 36 -18 29 C-31 20 -36 4 -31 -9 C-27 -25 -16 -34 0 -34 Z" fill="#8C3B33"/>
+      <circle r="22" fill="none" stroke="#6E2A24" stroke-width="2"/>
+      <text y="6" text-anchor="middle" font-family="'Palatino Linotype',Palatino,Georgia,serif" font-size="13" font-weight="700" letter-spacing="1" fill="#EBCBA8">DENIED</text>
+    </g>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.72;0.76;0.95;1" dur="10s" repeatCount="indefinite"/>
+  </g>
+</g>
+</svg>

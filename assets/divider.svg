@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60" width="1200" height="60" role="img" aria-label="ornamental divider">
+  <g fill="none" stroke="#B08D57" stroke-width="1.4" stroke-linecap="round">
+    <path d="M360 30 H560" stroke-dasharray="200" stroke-dashoffset="200"><animate attributeName="stroke-dashoffset" values="200;0;0" keyTimes="0;0.3;1" dur="12s" repeatCount="indefinite"/></path>
+    <path d="M840 30 H640" stroke-dasharray="200" stroke-dashoffset="200"><animate attributeName="stroke-dashoffset" values="200;0;0" keyTimes="0;0.3;1" dur="12s" repeatCount="indefinite"/></path>
+    <path d="M560 30 C580 14 596 18 600 30 C604 18 620 14 640 30 C620 46 604 42 600 30 C596 42 580 46 560 30 Z"/>
+  </g>
+  <circle cx="600" cy="30" r="4" fill="#8C3B33"/>
+  <circle cx="360" cy="30" r="2.2" fill="#B08D57"/><circle cx="840" cy="30" r="2.2" fill="#B08D57"/>
+</svg>

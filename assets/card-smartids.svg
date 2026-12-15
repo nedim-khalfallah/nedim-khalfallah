@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-labelledby="t d">
+  <title id="t">SmartIDS</title>
+  <desc id="d">SmartIDS: real-time network intrusion detection. Illustration: carts pass a town gate; the portcullis drops on a malicious one.</desc>
+  <defs>
+    <radialGradient id="vig" cx="50%" cy="45%" r="80%"><stop offset="0.55" stop-color="#F4EBD8"/><stop offset="1" stop-color="#D9C49C"/></radialGradient>
+    <filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="4"/><feColorMatrix values="0 0 0 0 0.42  0 0 0 0 0.32  0 0 0 0 0.18  0 0 0 0.10 0"/></filter>
+    <g id="cart"><rect x="-13" y="-10" width="26" height="12" rx="2"/><circle cx="-7" cy="4" r="3.5" fill="#4A3A26"/><circle cx="7" cy="4" r="3.5" fill="#4A3A26"/></g>
+    <clipPath id="arch"><path d="M266 250 V206 A24 24 0 0 1 314 206 V250 Z"/></clipPath>
+    <filter id="edgeRough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="6" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="14" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation="1.6"/></filter>
+    <mask id="deckle"><rect x="6" y="6" width="388" height="288" rx="8" fill="#fff" filter="url(#edgeRough)"/></mask>
+  </defs>
+  <g mask="url(#deckle)">
+  <rect width="400" height="300" rx="6" fill="url(#vig)"/>
+  <rect width="400" height="300" rx="6" filter="url(#paper)"/>
+  <rect x="18" y="18" width="364" height="264" fill="none" stroke="#B08D57" stroke-width="0.7"/>
+  <g font-family="'Palatino Linotype','Book Antiqua',Palatino,Georgia,serif">
+    <text x="30" y="64" font-size="40" fill="#2E2419">SmartIDS</text>
+    <text x="30" y="92" font-size="16" font-style="italic" fill="#4A3A26">every packet questioned at the gate</text>
+    <text x="30" y="116" font-size="14" letter-spacing="1.5" font-variant="small-caps" fill="#3E5C4A">real-time NIDS · NN / XGBoost</text>
+    <text x="30" y="276" font-size="13" letter-spacing="1" font-variant="small-caps" fill="#6B5537">Scapy · 41 NSL-KDD features · Next.js</text>
+  </g>
+  <path d="M24 250 H376" stroke="#8A6F47" stroke-width="1.2"/>
+
+  <!-- carts: honest ones pass through -->
+  <g fill="#3E5C4A" stroke="#2E2419" stroke-width="1">
+    <use href="#cart"><animateMotion path="M10 244 H420" dur="9s" repeatCount="indefinite"/></use>
+    <use href="#cart"><animateMotion path="M10 244 H420" dur="9s" begin="3s" repeatCount="indefinite"/></use>
+  </g>
+  <!-- the malicious cart stops at the gate -->
+  <g fill="#8C3B33" stroke="#2E2419" stroke-width="1">
+    <use href="#cart">
+      <animateMotion path="M10 244 H244" dur="9s" begin="1.5s" keyPoints="0;1;1" keyTimes="0;0.5;1" calcMode="linear" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.02;0.5;0.8;0.88;1" dur="9s" begin="1.5s" repeatCount="indefinite"/>
+    </use>
+  </g>
+
+  <!-- gatehouse -->
+  <g stroke="#4A3A26" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M250 250 V170 H258 V162 H266 V170 H276 V162 H284 V170 H296 V162 H304 V170 H314 V162 H322 V170 H330 V250 H314 V206 A24 24 0 0 0 266 206 V250 Z" fill="#E8DABB"/>
+  </g>
+  <!-- portcullis -->
+  <g clip-path="url(#arch)">
+    <g stroke="#4A3A26" stroke-width="2.2">
+      <path d="M272 120 V250 M281 120 V250 M290 120 V250 M299 120 V250 M308 120 V250 M266 140 H314 M266 160 H314 M266 180 H314 M266 200 H314 M266 220 H314 M266 240 H314"/>
+      <animateTransform attributeName="transform" type="translate" values="0 -60;0 -60;0 0;0 0;0 -60;0 -60" keyTimes="0;0.6;0.66;0.85;0.95;1" dur="9s" repeatCount="indefinite"/>
+    </g>
+  </g>
+  <text x="200" y="214" text-anchor="middle" font-family="'Palatino Linotype',Palatino,Georgia,serif" font-size="14" font-style="italic" fill="#8C3B33" opacity="0">malicious, halted
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.64;0.68;0.86;0.92" dur="9s" repeatCount="indefinite"/></text>
+</g>
+</svg>

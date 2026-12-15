@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380" role="img" aria-labelledby="t d">
+  <title id="t">UPDC</title>
+  <desc id="d">UPDC: detecting protocol-deviating federated-learning clients from network metadata at the O-RAN RIC, under review at IEEE WCNC. Illustration: messengers ride from villages to the keep; one keeps the wrong hours and its village is marked.</desc>
+  <defs>
+    <radialGradient id="vig" cx="50%" cy="45%" r="80%"><stop offset="0.55" stop-color="#F4EBD8"/><stop offset="1" stop-color="#D9C49C"/></radialGradient>
+    <filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="5"/><feColorMatrix values="0 0 0 0 0.42  0 0 0 0 0.32  0 0 0 0 0.18  0 0 0 0.10 0"/></filter>
+    <g id="tower" stroke="#4A3A26" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M-11 12 V-6 H-7 V-11 H-3 V-6 H3 V-11 H7 V-6 H11 V12 Z" fill="#E8DABB"/>
+      <path d="M-3 12 V5 A3 3 0 0 1 3 5 V12" fill="#4A3A26"/>
+    </g>
+    <path id="a" d="M362 120 Q410 160 462 196"/>
+    <path id="b" d="M372 312 Q420 270 460 226"/>
+    <path id="c" d="M560 316 Q520 270 482 228"/>
+    <path id="e" d="M566 120 Q520 160 484 196"/>
+    <filter id="edgeRough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="6" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="14" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation="1.6"/></filter>
+    <mask id="deckle"><rect x="6" y="6" width="588" height="368" rx="8" fill="#fff" filter="url(#edgeRough)"/></mask>
+  </defs>
+  <g mask="url(#deckle)">
+  <rect width="600" height="380" rx="6" fill="url(#vig)"/>
+  <rect width="600" height="380" rx="6" filter="url(#paper)"/>
+  <rect x="18" y="18" width="564" height="344" fill="none" stroke="#8A6F47" stroke-width="0.5"/>
+
+  <g font-family="'Palatino Linotype','Book Antiqua',Palatino,'URW Palladio L',Georgia,serif">
+    <text x="44" y="64" font-size="15" letter-spacing="3" fill="#8C3B33" font-variant="small-caps">Folio II · Research</text>
+    <text x="42" y="112" font-size="48" fill="#2E2419">UPDC</text>
+    <text x="44" y="146" font-size="20" font-style="italic" fill="#4A3A26">Who breaks the round's rules?</text>
+    <text x="44" y="176" font-size="15" letter-spacing="1.5" fill="#3E5C4A" font-variant="small-caps">IEEE WCNC · under review</text>
+    <path d="M44 194 H310" stroke="#B08D57" stroke-width="1"/>
+    <text x="44" y="234" font-size="17" fill="#4A3A26">Clients of a federated round</text>
+    <text x="44" y="260" font-size="17" fill="#4A3A26">send their work to the RIC.</text>
+    <text x="44" y="286" font-size="17" fill="#4A3A26">From timing and volume alone,</text>
+    <text x="44" y="320" font-size="17" font-style="italic" fill="#8C3B33">the keep learns who strays.</text>
+  </g>
+
+  <g fill="none" stroke="#6B5537" stroke-width="1.3" stroke-dasharray="1 6" stroke-linecap="round">
+    <use href="#a"/><use href="#b"/><use href="#c"/><use href="#e"/>
+  </g>
+  <use href="#tower" x="362" y="112"/>
+  <use href="#tower" x="372" y="304"/>
+  <use href="#tower" x="560" y="308"/>
+  <use href="#tower" x="566" y="112"/>
+  <!-- straying village pennant -->
+  <path d="M560 296 V282" stroke="#4A3A26" stroke-width="1.4"/>
+  <path d="M560 282 L574 286 L560 291 Z">
+    <animate attributeName="fill" values="#3E5C4A;#3E5C4A;#8C3B33;#8C3B33;#3E5C4A" keyTimes="0;0.5;0.56;0.94;1" dur="12s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- keep -->
+  <g transform="translate(472 214) scale(1.8)"><use href="#tower"/></g>
+  <path d="M472 192 V172" stroke="#4A3A26" stroke-width="1.6"/>
+  <path d="M472 172 Q484 174 494 170 Q490 176 494 182 Q484 178 472 181 Z" fill="#8C3B33">
+    <animate attributeName="d" values="M472 172 Q484 174 494 170 Q490 176 494 182 Q484 178 472 181 Z;M472 172 Q484 168 494 173 Q489 178 494 184 Q484 182 472 181 Z;M472 172 Q484 174 494 170 Q490 176 494 182 Q484 178 472 181 Z" dur="5s" repeatCount="indefinite"/>
+  </path>
+  <text x="472" y="262" text-anchor="middle" font-family="'Palatino Linotype',Palatino,Georgia,serif" font-size="13" font-style="italic" fill="#6B5537">the RIC</text>
+
+  <!-- punctual messengers -->
+  <g fill="#2E2419">
+    <circle r="3.6"><animateMotion dur="6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.6 1"><mpath href="#a"/></animateMotion></circle>
+    <circle r="3.6"><animateMotion dur="6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.6 1"><mpath href="#b"/></animateMotion></circle>
+    <circle r="3.6"><animateMotion dur="6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.6 1"><mpath href="#e"/></animateMotion></circle>
+  </g>
+  <!-- the one that keeps the wrong hours -->
+  <circle r="3.8">
+    <animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0.2;0.15;0.3;1" keyTimes="0;0.3;0.45;0.6;1" calcMode="linear"><mpath href="#c"/></animateMotion>
+    <animate attributeName="fill" values="#2E2419;#2E2419;#8C3B33;#8C3B33;#2E2419" keyTimes="0;0.5;0.56;0.94;1" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <text x="510" y="350" text-anchor="middle" font-family="'Palatino Linotype',Palatino,Georgia,serif" font-size="14" font-style="italic" fill="#8C3B33" opacity="0">isolated
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.56;0.62;0.9;0.95" dur="12s" repeatCount="indefinite"/></text>
+</g>
+</svg>
