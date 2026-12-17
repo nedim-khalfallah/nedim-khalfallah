@@ -1,9 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60" width="1200" height="60" role="img" aria-label="ornamental divider">
-  <g fill="none" stroke="#B08D57" stroke-width="1.4" stroke-linecap="round">
-    <path d="M360 30 H560" stroke-dasharray="200" stroke-dashoffset="200"><animate attributeName="stroke-dashoffset" values="200;0;0" keyTimes="0;0.3;1" dur="12s" repeatCount="indefinite"/></path>
-    <path d="M840 30 H640" stroke-dasharray="200" stroke-dashoffset="200"><animate attributeName="stroke-dashoffset" values="200;0;0" keyTimes="0;0.3;1" dur="12s" repeatCount="indefinite"/></path>
-    <path d="M560 30 C580 14 596 18 600 30 C604 18 620 14 640 30 C620 46 604 42 600 30 C596 42 580 46 560 30 Z"/>
-  </g>
-  <circle cx="600" cy="30" r="4" fill="#8C3B33"/>
-  <circle cx="360" cy="30" r="2.2" fill="#B08D57"/><circle cx="840" cy="30" r="2.2" fill="#B08D57"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 50" width="1200" height="50" role="img" aria-label="ornamental divider">
+<defs><linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9A45C" stop-opacity="0"/><stop offset="1" stop-color="#C9A45C"/></linearGradient>
+<linearGradient id="r" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9A45C"/><stop offset="1" stop-color="#C9A45C" stop-opacity="0"/></linearGradient></defs>
+<rect x="340" y="24.5" width="230" height="1" fill="url(#l)"/><rect x="630" y="24.5" width="230" height="1" fill="url(#r)"/>
+<g fill="none" stroke="#C9A45C" stroke-width="1.1"><path d="M570 25 C582 14 594 16 600 25 C606 16 618 14 630 25 C618 36 606 34 600 25 C594 34 582 36 570 25 Z"/></g>
+<rect x="596" y="21" width="8" height="8" fill="#C9A45C" transform="rotate(45 600 25)"><animate attributeName="opacity" values="1;0.5;1" dur="4s" repeatCount="indefinite"/></rect>
 </svg>

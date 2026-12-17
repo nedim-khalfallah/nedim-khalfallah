@@ -1,12 +1,10 @@
 <img src="assets/hero.svg" width="100%" alt="Nedim Khalfallah: researcher, engineer, teacher. On the security of distributed learning over 6G and O-RAN, and on the systems that keep watch over real networks. PhD researcher at ENSI, Teaching Assistant at MedTech, software engineer.">
 
 <p align="center">
-  <a href="https://orcid.org/0009-0009-4336-4254"><img src="https://img.shields.io/badge/ORCID-0009--0009--4336--4254-B08D57?style=flat-square&labelColor=3E5C4A&logo=orcid&logoColor=F4EBD8" alt="ORCID 0009-0009-4336-4254"></a>
-  <a href="https://www.linkedin.com/in/nedim-khalfallah"><img src="https://img.shields.io/badge/LinkedIn-nedim--khalfallah-B08D57?style=flat-square&labelColor=3E5C4A&logo=linkedin&logoColor=F4EBD8" alt="LinkedIn"></a>
-  <a href="mailto:nedim.khalfallah.nk@gmail.com"><img src="https://img.shields.io/badge/Email-write%20to%20me-B08D57?style=flat-square&labelColor=3E5C4A&logo=gmail&logoColor=F4EBD8" alt="Email nedim.khalfallah.nk@gmail.com"></a>
+  <a href="https://orcid.org/0009-0009-4336-4254"><img src="https://img.shields.io/badge/ORCID-0009--0009--4336--4254-C9A45C?style=flat-square&labelColor=1B1E25&logo=orcid&logoColor=C9A45C" alt="ORCID 0009-0009-4336-4254"></a>
+  <a href="https://www.linkedin.com/in/nedim-khalfallah"><img src="https://img.shields.io/badge/LinkedIn-nedim--khalfallah-C9A45C?style=flat-square&labelColor=1B1E25&logo=linkedin&logoColor=C9A45C" alt="LinkedIn"></a>
+  <a href="mailto:nedim.khalfallah.nk@gmail.com"><img src="https://img.shields.io/badge/Email-write%20to%20me-C9A45C?style=flat-square&labelColor=1B1E25&logo=gmail&logoColor=C9A45C" alt="Email nedim.khalfallah.nk@gmail.com"></a>
 </p>
-
-<img src="assets/charter.svg" width="100%" alt="The charter of Nedim Khalfallah. Who: researcher at ENSI, teacher at MedTech, engineer. Quest: trust and security in distributed multi-party LLM systems over 6G. Research: FLOOR and UPDC, two papers under review. Engineering: Pulse in production, LLM guardrails, SmartIDS, FlowX. Teaching: software engineering, 6 classes, 31 teams, 31 mystery boxes. Tongues: Arabic, English, French, Dutch.">
 
 I work in three crafts at once. As a **researcher**, I study what an operator can prove about distributed learning from the network alone. As an **engineer**, I build security systems that run in production. As a **teacher**, I help undergraduates learn to build software.
 
@@ -21,7 +19,7 @@ I work in three crafts at once. As a **researcher**, I study what an operator ca
 - **[UPDC](https://github.com/nedim-khalfallah/fl-ric-detection)**: *Unmasking Protocol-Deviating FL Clients using O-RAN xApp/rApp*. IEEE WCNC, under review. It runs 30 seeds and is validated on real 5G channel traces.
 - **PhD thesis (in progress):** *Trust and Security in Distributed Multi-Party LLM Systems over 6G Networks*, ENSI.
 
-<img src="assets/scene-engineering.svg" width="100%" alt="Chapter II, Engineering: a forge and watermill in a valley at sunset, sparks flying, a beacon lit on the ridge.">
+<img src="assets/scene-engineering.svg" width="100%" alt="Chapter II, Engineering: a blacksmith strikes the anvil in a stone forge at dusk, sparks flying, a waterwheel turning and a beacon lit on the ridge.">
 
 <img src="assets/road.svg" width="100%" alt="The engineer's road: 2024 WeMake3D, firmware auto-builder; 2025 CrossRealms, LLM guardrails for agents; 2026 Pulse, an IDPS in production; 2026 onward MedTech, teaching the craft.">
 
@@ -45,7 +43,7 @@ I work in three crafts at once. As a **researcher**, I study what an operator ca
 
 </details>
 
-<img src="assets/scene-teaching.svg" width="100%" alt="Chapter III, Teaching: an academy on a hill above morning mist, students walking up the path.">
+<img src="assets/scene-teaching.svg" width="100%" alt="Chapter III, Teaching: a stone scriptorium in morning light, dust drifting in the window beams beside a candle-lit lectern and shelves of books.">
 
 <a href="https://github.com/nedim-khalfallah/Sophomore-Final-Project-Fall-2026"><img src="assets/card-teaching.svg" width="100%" alt="CS341 Mystery Box: letters go into a locked chest and come out in another order until the law is deciphered. 6 sophomore classes, 31 teams, 31 unique boxes."></a>
 

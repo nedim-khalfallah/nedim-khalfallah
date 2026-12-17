@@ -1,54 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380" role="img" aria-labelledby="t d">
-  <title id="t">FLOOR</title>
-  <desc id="d">FLOOR: passive timing bounds on claimed training work at AI-RAN edge sites, under review at IEEE Networking Letters. Illustration: an hourglass runs out before the claimed work could be done, and the claim is sealed as denied.</desc>
-  <defs>
-    <radialGradient id="vig" cx="50%" cy="45%" r="80%"><stop offset="0.55" stop-color="#F4EBD8"/><stop offset="1" stop-color="#D9C49C"/></radialGradient>
-    <filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 0.42  0 0 0 0 0.32  0 0 0 0 0.18  0 0 0 0.10 0"/></filter>
-    <clipPath id="top"><path d="M-34 -62 H34 C34 -30 6 -12 0 0 C-6 -12 -34 -30 -34 -62 Z"/></clipPath>
-    <clipPath id="bot"><path d="M-34 62 H34 C34 30 6 12 0 0 C-6 12 -34 30 -34 62 Z"/></clipPath>
-    <filter id="edgeRough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="6" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="14" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation="1.6"/></filter>
-    <mask id="deckle"><rect x="6" y="6" width="588" height="368" rx="8" fill="#fff" filter="url(#edgeRough)"/></mask>
-  </defs>
-  <g mask="url(#deckle)">
-  <rect width="600" height="380" rx="6" fill="url(#vig)"/>
-  <rect width="600" height="380" rx="6" filter="url(#paper)"/>
-  <rect x="18" y="18" width="564" height="344" fill="none" stroke="#8A6F47" stroke-width="0.5"/>
-
-  <g font-family="'Palatino Linotype','Book Antiqua',Palatino,'URW Palladio L',Georgia,serif">
-    <text x="44" y="64" font-size="15" letter-spacing="3" fill="#8C3B33" font-variant="small-caps">Folio I · Research</text>
-    <text x="42" y="112" font-size="48" fill="#2E2419">FLOOR</text>
-    <text x="44" y="146" font-size="20" font-style="italic" fill="#4A3A26">Was that training work even possible?</text>
-    <text x="44" y="176" font-size="15" letter-spacing="1.5" fill="#3E5C4A" font-variant="small-caps">IEEE Networking Letters · under review</text>
-    <path d="M44 194 H330" stroke="#B08D57" stroke-width="1"/>
-    <text x="44" y="234" font-size="17" fill="#4A3A26">A tenant claims a round of training.</text>
-    <text x="44" y="260" font-size="17" fill="#4A3A26">The operator watches only the clock</text>
-    <text x="44" y="286" font-size="17" fill="#4A3A26">and the labels on the wire.</text>
-    <text x="44" y="320" font-size="17" font-style="italic" fill="#8C3B33">If the hours could not hold it, it is denied.</text>
-  </g>
-
-  <!-- hourglass -->
-  <g transform="translate(468 196)">
-    <g>
-      <path d="M-46 -72 H46 M-46 72 H46" stroke="#4A3A26" stroke-width="5" stroke-linecap="round"/>
-      <path d="M-40 -72 V72 M40 -72 V72" stroke="#6B5537" stroke-width="2.4"/>
-      <path d="M-34 -62 H34 C34 -30 6 -12 0 0 C6 12 34 30 34 62 H-34 C-34 30 -6 12 0 0 C-6 -12 -34 -30 -34 -62 Z" fill="#FBF6EA" fill-opacity="0.6" stroke="#6B5537" stroke-width="1.6"/>
-      <g clip-path="url(#top)"><rect x="-40" y="-62" width="80" height="62" fill="#C9A15E">
-        <animate attributeName="y" values="-62;-62;0;0" keyTimes="0;0.05;0.7;1" dur="10s" repeatCount="indefinite"/></rect></g>
-      <g clip-path="url(#bot)"><rect x="-40" y="62" width="80" height="62" fill="#C9A15E">
-        <animate attributeName="y" values="62;62;12;12" keyTimes="0;0.05;0.7;1" dur="10s" repeatCount="indefinite"/></rect></g>
-      <line x1="0" y1="0" x2="0" y2="58" stroke="#C9A15E" stroke-width="1.6">
-        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.68;0.7;1" dur="10s" repeatCount="indefinite"/></line>
-    </g>
-  </g>
-
-  <!-- wax seal: denied -->
-  <g opacity="0">
-    <g transform="translate(468 300) rotate(-10)">
-      <path d="M0 -34 C14 -36 25 -27 31 -13 C38 0 34 16 25 25 C14 36 -7 36 -18 29 C-31 20 -36 4 -31 -9 C-27 -25 -16 -34 0 -34 Z" fill="#8C3B33"/>
-      <circle r="22" fill="none" stroke="#6E2A24" stroke-width="2"/>
-      <text y="6" text-anchor="middle" font-family="'Palatino Linotype',Palatino,Georgia,serif" font-size="13" font-weight="700" letter-spacing="1" fill="#EBCBA8">DENIED</text>
-    </g>
-    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.72;0.76;0.95;1" dur="10s" repeatCount="indefinite"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" role="img" aria-labelledby="t d">
+<title id="t">FLOOR</title>
+<desc id="d">FLOOR, IEEE Networking Letters, under review: was that training work even possible? A brass hourglass drains; when the claimed work could not fit in the time, a red wax seal reading DENIED is stamped.</desc>
+<defs>
+<clipPath id="cc"><rect width="600" height="340" rx="12"/></clipPath>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D2027"/><stop offset="1" stop-color="#0D0F13"/></linearGradient>
+<radialGradient id="vig" cx="50%" cy="45%" r="75%"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.55"/></radialGradient>
+<filter id="stone" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.018 0.03" numOctaves="5" seed="31"/><feDiffuseLighting surfaceScale="2.5" lighting-color="#ffffff"><feDistantLight azimuth="225" elevation="55"/></feDiffuseLighting><feColorMatrix values="0 0 0 0 1  0 0 0 0 0.94  0 0 0 0 0.85  0.33 0.33 0.33 0 -0.62"/></filter>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="31"/><feColorMatrix values="0 0 0 0 0.5  0 0 0 0 0.45  0 0 0 0 0.4  0 0 0 0.07 0"/></filter>
+<filter id="shadow" x="-10%" y="-40%" width="120%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/><feFlood flood-color="#04050A" flood-opacity="0.85"/><feComposite in2="b" operator="in" result="s"/><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+<filter id="blur" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="14"/></filter>
+<radialGradient id="warm"><stop offset="0" stop-color="#FFE9B4"/><stop offset="0.3" stop-color="#FFB85C" stop-opacity="0.6"/><stop offset="1" stop-color="#FF9A3C" stop-opacity="0"/></radialGradient>
+<radialGradient id="redglow"><stop offset="0" stop-color="#FFB4A0"/><stop offset="0.3" stop-color="#E0523C" stop-opacity="0.7"/><stop offset="1" stop-color="#E0523C" stop-opacity="0"/></radialGradient>
+<linearGradient id="brass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4A3210"/><stop offset="0.3" stop-color="#C9A04E"/><stop offset="0.48" stop-color="#FFEBB5"/><stop offset="0.64" stop-color="#C9A04E"/><stop offset="1" stop-color="#4A3210"/></linearGradient>
+<linearGradient id="brassV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE7A8"/><stop offset="0.45" stop-color="#C9A04E"/><stop offset="1" stop-color="#4A3210"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9EDF2"/><stop offset="0.35" stop-color="#8A93A0"/><stop offset="0.55" stop-color="#F4F6F8"/><stop offset="1" stop-color="#4A515C"/></linearGradient>
+<linearGradient id="stoneT" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#23262E"/><stop offset="0.55" stop-color="#5A5F6C"/><stop offset="0.8" stop-color="#4A4E5A"/><stop offset="1" stop-color="#2C2F38"/></linearGradient>
+<g id="cn" fill="none" stroke="#C9A45C" stroke-linecap="round"><path d="M0 42 V12 Q0 0 12 0 H42" stroke-width="1.2"/><path d="M7 28 V14 Q7 7 14 7 H28" stroke-width="0.8" opacity="0.55"/><path d="M14 14 Q23 16 25 25" stroke-width="0.8" opacity="0.7"/><circle cx="26" cy="26" r="2" fill="#C9A45C" stroke="none"/></g>
+<linearGradient id="glass" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.2"/><stop offset="0.3" stop-color="#fff" stop-opacity="0.04"/><stop offset="0.75" stop-color="#fff" stop-opacity="0.03"/><stop offset="1" stop-color="#fff" stop-opacity="0.14"/></linearGradient>
+<linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2D28C"/><stop offset="1" stop-color="#B8863F"/></linearGradient>
+<clipPath id="topb"><path d="M458 104 C458 158 486 176 488 192 H492 C494 176 522 158 522 104 Z"/></clipPath>
+<clipPath id="botb"><path d="M488 192 C486 208 458 222 458 276 H522 C522 222 494 208 492 192 Z"/></clipPath>
+<radialGradient id="wax" cx="0.4" cy="0.35"><stop offset="0" stop-color="#C0503F"/><stop offset="0.6" stop-color="#8A261D"/><stop offset="1" stop-color="#561410"/></radialGradient>
+<filter id="waxedge" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence baseFrequency="0.09" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="6"/></filter>
+</defs>
+<g clip-path="url(#cc)">
+<rect width="600" height="340" fill="url(#bg)"/>
+<rect width="600" height="340" filter="url(#stone)" opacity="0.28"/>
+<g font-family="'Cormorant Garamond','Palatino Linotype','Book Antiqua',Palatino,'URW Palladio L',Georgia,serif" filter="url(#shadow)">
+<text x="44" y="62" font-size="12" letter-spacing="4" fill="#C9A45C">FOLIO I  ·  RESEARCH</text>
+<text x="42" y="110" font-size="48" fill="#F1E9DA" letter-spacing="1">FLOOR</text>
+<text x="44" y="142" font-size="17" font-style="italic" fill="#CFC6B4">Was that training work even possible?</text>
+<rect x="44" y="156" width="120" height="1" fill="#C9A45C" opacity="0.6"/>
+<text x="44" y="176" font-size="11" letter-spacing="2.5" fill="#9E9480">IEEE NETWORKING LETTERS  ·  UNDER REVIEW</text>
 </g>
+<g font-family="'Cormorant Garamond','Palatino Linotype','Book Antiqua',Palatino,'URW Palladio L',Georgia,serif" font-size="16" fill="#D8D0C0"><text x="44" y="228">A tenant claims a round of training.</text><text x="44" y="252">The operator sees only the clock</text><text x="44" y="276">and the labels on the wire.</text>
+<text x="44" y="306" font-style="italic" fill="#D98B6E">If the hours could not hold it, it is denied.</text></g>
+<circle cx="490" cy="190" r="100" fill="url(#warm)" opacity="0.14"/>
+<g clip-path="url(#topb)"><rect x="450" y="128" width="80" height="70" fill="url(#sand)"><animate attributeName="y" values="128;192;192;128" keyTimes="0;0.7;0.98;1" dur="10s" repeatCount="indefinite"/></rect></g>
+<g clip-path="url(#botb)"><rect x="450" y="276" width="80" height="90" fill="url(#sand)"><animate attributeName="y" values="276;234;234;276" keyTimes="0;0.7;0.98;1" dur="10s" repeatCount="indefinite"/></rect>
+<g><ellipse cx="490" cy="0" rx="24" ry="8" fill="#E9C47E"/><animateTransform attributeName="transform" type="translate" values="0 276;0 234;0 234;0 276" keyTimes="0;0.7;0.98;1" dur="10s" repeatCount="indefinite"/></g></g>
+<rect x="489.2" y="190" width="1.6" height="84" fill="#EFCF86"><animate attributeName="height" values="84;44;0;0;84" keyTimes="0;0.69;0.7;0.98;1" dur="10s" repeatCount="indefinite"/></rect>
+<path d="M458 104 C458 158 486 176 488 192 C486 208 458 222 458 276 H522 C522 222 494 208 492 192 C494 176 522 158 522 104 Z" fill="url(#glass)" stroke="#EDE3C8" stroke-opacity="0.4" stroke-width="1.2"/>
+<path d="M465 112 C465 148 478 168 484 182 M465 268 C465 236 476 216 484 204" stroke="#fff" stroke-opacity="0.35" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="444" y="104" width="7" height="172" fill="url(#brass)"/><rect x="529" y="104" width="7" height="172" fill="url(#brass)"/>
+<rect x="436" y="92" width="108" height="13" rx="3" fill="url(#brass)"/><rect x="442" y="87" width="96" height="6" rx="2" fill="url(#brassV)"/>
+<rect x="436" y="276" width="108" height="13" rx="3" fill="url(#brass)"/><rect x="442" y="288" width="96" height="6" rx="2" fill="url(#brassV)"/>
+<g transform="translate(548 282)"><g opacity="0">
+<circle r="30" fill="url(#wax)" filter="url(#waxedge)"/><circle r="21" fill="none" stroke="#F0C2A8" stroke-opacity="0.35"/>
+<text y="4" text-anchor="middle" font-family="'Cormorant Garamond','Palatino Linotype','Book Antiqua',Palatino,'URW Palladio L',Georgia,serif" font-size="10" letter-spacing="1.5" fill="#F6D8C4">DENIED</text>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.72;0.76;0.95;1" dur="10s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="scale" values="1.8;1.8;1;1;1" keyTimes="0;0.72;0.76;0.95;1" dur="10s" repeatCount="indefinite"/>
+</g></g>
+<rect width="600" height="340" fill="url(#vig)"/>
+<rect width="600" height="340" filter="url(#grain)"/>
+</g>
+<rect x="14" y="14" width="572" height="312" rx="6" fill="none" stroke="#C9A45C" stroke-opacity="0.55" stroke-width="0.9"/>
+<rect x="21" y="21" width="558" height="298" rx="4" fill="none" stroke="#C9A45C" stroke-opacity="0.18" stroke-width="0.6"/>
+<use href="#cn" transform="translate(14 14)"/>
+<use href="#cn" transform="translate(586 14) scale(-1 1)"/>
+<use href="#cn" transform="translate(14 326) scale(1 -1)"/>
+<use href="#cn" transform="translate(586 326) scale(-1 -1)"/>
 </svg>

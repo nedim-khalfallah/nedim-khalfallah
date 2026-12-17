@@ -1,48 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-labelledby="t d">
-  <title id="t">Pulse</title>
-  <desc id="d">Pulse: a hybrid intrusion detection and prevention system, 88% F1, in production. Illustration: a watchtower whose beacon flares when an intruder approaches.</desc>
-  <defs>
-    <radialGradient id="vig" cx="50%" cy="45%" r="80%"><stop offset="0.55" stop-color="#F4EBD8"/><stop offset="1" stop-color="#D9C49C"/></radialGradient>
-    <filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="2"/><feColorMatrix values="0 0 0 0 0.42  0 0 0 0 0.32  0 0 0 0 0.18  0 0 0 0.10 0"/></filter>
-    <radialGradient id="glow"><stop offset="0" stop-color="#E8A23A" stop-opacity="0.55"/><stop offset="1" stop-color="#E8A23A" stop-opacity="0"/></radialGradient>
-    <filter id="edgeRough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="6" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="14" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation="1.6"/></filter>
-    <mask id="deckle"><rect x="6" y="6" width="388" height="288" rx="8" fill="#fff" filter="url(#edgeRough)"/></mask>
-  </defs>
-  <g mask="url(#deckle)">
-  <rect width="400" height="300" rx="6" fill="url(#vig)"/>
-  <rect width="400" height="300" rx="6" filter="url(#paper)"/>
-  <rect x="18" y="18" width="364" height="264" fill="none" stroke="#B08D57" stroke-width="0.7"/>
-  <g font-family="'Palatino Linotype','Book Antiqua',Palatino,Georgia,serif">
-    <text x="30" y="64" font-size="40" fill="#2E2419">Pulse</text>
-    <text x="30" y="92" font-size="16" font-style="italic" fill="#4A3A26">a watchtower for small businesses</text>
-    <text x="30" y="116" font-size="14" letter-spacing="1.5" font-variant="small-caps" fill="#3E5C4A">hybrid IDPS · 88% F1</text>
-    <text x="30" y="276" font-size="13" letter-spacing="1" font-variant="small-caps" fill="#6B5537">NIDS + HIDS · MQTT · in production</text>
-  </g>
-
-  <!-- ground -->
-  <path d="M24 250 Q200 238 376 250" fill="none" stroke="#8A6F47" stroke-width="1.2"/>
-  <!-- tower -->
-  <g stroke="#4A3A26" stroke-width="1.8" stroke-linejoin="round">
-    <path d="M262 250 L270 172 H310 L318 250 Z" fill="#E8DABB"/>
-    <path d="M262 172 V158 H270 V164 H278 V158 H286 V164 H294 V158 H302 V164 H310 V158 H318 V172 Z" fill="#E8DABB"/>
-    <path d="M285 250 V232 A5 5 0 0 1 295 232 V250" fill="#4A3A26"/>
-    <rect x="286" y="190" width="8" height="14" fill="#4A3A26"/>
-  </g>
-  <!-- beacon -->
-  <circle cx="290" cy="140" r="30" fill="url(#glow)">
-    <animate attributeName="r" values="24;26;24;24;44;30;24" keyTimes="0;0.15;0.3;0.55;0.65;0.85;1" dur="8s" repeatCount="indefinite"/>
-  </circle>
-  <g transform="translate(290 158)"><path d="M-8 0 C-12 -12 -4 -18 0 -28 C4 -18 12 -12 8 0 Z" fill="#D9822B">
-    <animateTransform attributeName="transform" type="scale" additive="sum" values="1 1;1 1.08;1 0.96;1 1" dur="1.6s" repeatCount="indefinite"/>
-    <animate attributeName="fill" values="#D9822B;#D9822B;#C0392B;#D9822B;#D9822B" keyTimes="0;0.55;0.65;0.85;1" dur="8s" repeatCount="indefinite"/>
-  </path></g>
-  <!-- intruder approaching -->
-  <g fill="#8C3B33">
-    <circle r="4" cy="-14"/><path d="M-4 -8 H4 L5 6 H-5 Z"/>
-    <animateTransform attributeName="transform" type="translate" values="40 244;40 244;200 244;200 244;40 244" keyTimes="0;0.2;0.6;0.85;1" dur="8s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2;0.25;0.8;0.85;1" dur="8s" repeatCount="indefinite"/>
-  </g>
-  <text x="205" y="222" font-family="'Palatino Linotype',Palatino,Georgia,serif" font-size="14" font-style="italic" fill="#8C3B33" text-anchor="middle" opacity="0">alert raised
-    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.6;0.65;0.8;0.85" dur="8s" repeatCount="indefinite"/></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" width="400" height="340" role="img" aria-labelledby="t d">
+<title id="t">Pulse</title>
+<desc id="d">Pulse, a hybrid intrusion detection and prevention system with 88% F1, in production. A stone watchtower sweeps the night with its beacon; when a cloaked intruder approaches, the fire flares red and an alert is raised.</desc>
+<defs>
+<clipPath id="cc"><rect width="400" height="340" rx="12"/></clipPath>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D2027"/><stop offset="1" stop-color="#0D0F13"/></linearGradient>
+<radialGradient id="vig" cx="50%" cy="45%" r="75%"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.55"/></radialGradient>
+<filter id="stone" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.018 0.03" numOctaves="5" seed="41"/><feDiffuseLighting surfaceScale="2.5" lighting-color="#ffffff"><feDistantLight azimuth="225" elevation="55"/></feDiffuseLighting><feColorMatrix values="0 0 0 0 1  0 0 0 0 0.94  0 0 0 0 0.85  0.33 0.33 0.33 0 -0.62"/></filter>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="41"/><feColorMatrix values="0 0 0 0 0.5  0 0 0 0 0.45  0 0 0 0 0.4  0 0 0 0.07 0"/></filter>
+<filter id="shadow" x="-10%" y="-40%" width="120%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/><feFlood flood-color="#04050A" flood-opacity="0.85"/><feComposite in2="b" operator="in" result="s"/><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+<filter id="blur" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="14"/></filter>
+<radialGradient id="warm"><stop offset="0" stop-color="#FFE9B4"/><stop offset="0.3" stop-color="#FFB85C" stop-opacity="0.6"/><stop offset="1" stop-color="#FF9A3C" stop-opacity="0"/></radialGradient>
+<radialGradient id="redglow"><stop offset="0" stop-color="#FFB4A0"/><stop offset="0.3" stop-color="#E0523C" stop-opacity="0.7"/><stop offset="1" stop-color="#E0523C" stop-opacity="0"/></radialGradient>
+<linearGradient id="brass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4A3210"/><stop offset="0.3" stop-color="#C9A04E"/><stop offset="0.48" stop-color="#FFEBB5"/><stop offset="0.64" stop-color="#C9A04E"/><stop offset="1" stop-color="#4A3210"/></linearGradient>
+<linearGradient id="brassV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE7A8"/><stop offset="0.45" stop-color="#C9A04E"/><stop offset="1" stop-color="#4A3210"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9EDF2"/><stop offset="0.35" stop-color="#8A93A0"/><stop offset="0.55" stop-color="#F4F6F8"/><stop offset="1" stop-color="#4A515C"/></linearGradient>
+<linearGradient id="stoneT" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#23262E"/><stop offset="0.55" stop-color="#5A5F6C"/><stop offset="0.8" stop-color="#4A4E5A"/><stop offset="1" stop-color="#2C2F38"/></linearGradient>
+<g id="cn" fill="none" stroke="#C9A45C" stroke-linecap="round"><path d="M0 42 V12 Q0 0 12 0 H42" stroke-width="1.2"/><path d="M7 28 V14 Q7 7 14 7 H28" stroke-width="0.8" opacity="0.55"/><path d="M14 14 Q23 16 25 25" stroke-width="0.8" opacity="0.7"/><circle cx="26" cy="26" r="2" fill="#C9A45C" stroke="none"/></g>
+<linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E1424" stop-opacity="0"/><stop offset="1" stop-color="#1B2540"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFE2A6" stop-opacity="0"/><stop offset="1" stop-color="#FFE2A6" stop-opacity="0.22"/></linearGradient>
+</defs>
+<g clip-path="url(#cc)">
+<rect width="400" height="340" fill="url(#bg)"/>
+<rect width="400" height="340" filter="url(#stone)" opacity="0.28"/>
+<rect y="150" width="400" height="150" fill="url(#night)"/>
+<g font-family="'Cormorant Garamond','Palatino Linotype','Book Antiqua',Palatino,'URW Palladio L',Georgia,serif" filter="url(#shadow)">
+<text x="32" y="62" font-size="12" letter-spacing="4" fill="#C9A45C">ENGINEERING  ·  2026</text>
+<text x="30" y="102" font-size="40" fill="#F1E9DA" letter-spacing="1">Pulse</text>
+<text x="32" y="134" font-size="17" font-style="italic" fill="#CFC6B4">a watchtower for small businesses</text>
+<rect x="32" y="148" width="120" height="1" fill="#C9A45C" opacity="0.6"/>
+<text x="32" y="168" font-size="11" letter-spacing="2.5" fill="#9E9480">HYBRID IDPS  ·  88% F1</text>
 </g>
+<g transform="rotate(0 300 186)"><polygon points="300,186 60,262 60,300" fill="url(#beam)" filter="url(#soft)"/>
+<animateTransform attributeName="transform" type="rotate" values="-8 300 186;10 300 186;-8 300 186" dur="9s" repeatCount="indefinite"/></g>
+<path fill="#0B0D13" d="M0 340 V288 Q120 278 220 286 Q320 294 400 282 V340 Z"/>
+<path d="M276 292 L284 198 H316 L324 292 Z" fill="url(#stoneT)"/>
+<path d="M276 292 L284 198 H316 L324 292 Z" filter="url(#stone)" opacity="0.8"/>
+<path d="M280 198 V186 H287 V192 H294 V186 H306 V192 H313 V186 H320 V198 Z" fill="#4A4E5A"/>
+<rect x="296" y="216" width="8" height="15" rx="4" fill="#FFC872" opacity="0.9"/>
+<path d="M294 292 V276 A6 6 0 0 1 306 276 V292 Z" fill="#0A0B10"/>
+<path d="M288 186 L312 186 L308 178 H292 Z" fill="url(#brass)"/>
+<circle cx="300" cy="166" r="34" fill="url(#warm)" opacity="0.7"><animate attributeName="r" values="30;36;31;34;30" dur="1.8s" repeatCount="indefinite"/></circle>
+<circle cx="300" cy="166" r="40" fill="url(#redglow)" opacity="0"><animate attributeName="opacity" values="0;0;0.9;0.9;0" keyTimes="0;0.55;0.6;0.82;0.88" dur="8s" repeatCount="indefinite"/></circle>
+<path fill="#FF9A3C" d="M291 179 C288 168 296 162 300 150 C304 162 312 168 309 179 Z"><animate attributeName="d" values="M291 179 C288 168 296 162 300 150 C304 162 312 168 309 179 Z;M291 179 C287 166 297 160 301 146 C305 160 313 168 309 179 Z;M291 179 C289 169 295 162 299 152 C304 162 311 168 309 179 Z;M291 179 C288 168 296 162 300 150 C304 162 312 168 309 179 Z" dur="1s" repeatCount="indefinite"/></path>
+<path fill="#FFE7A6" d="M295 179 C294 172 298 168 300 162 C302 168 306 172 305 179 Z"><animate attributeName="d" values="M295 179 C294 172 298 168 300 162 C302 168 306 172 305 179 Z;M295 179 C293 171 299 166 300 158 C303 167 306 172 305 179 Z;M295 179 C294 172 298 168 300 162 C302 168 306 172 305 179 Z" dur="0.8s" repeatCount="indefinite"/></path>
+<g fill="#FFC86A"><circle r="1.2"><animateMotion path="M300 150 q-6 -20 4 -44" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="3s" repeatCount="indefinite"/></circle>
+<circle r="1"><animateMotion path="M302 150 q8 -18 -2 -40" dur="2.6s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="2.6s" begin="1.2s" repeatCount="indefinite"/></circle></g>
+<g opacity="0">
+<path d="M0 -26 C-6 -26 -9 -20 -9 -14 L-14 8 H14 L9 -14 C9 -20 6 -26 0 -26 Z" fill="#05060A" stroke="#D9614A" stroke-opacity="0.6" stroke-width="1"/>
+<animateTransform attributeName="transform" type="translate" values="30 286;30 286;210 288;210 288;30 286" keyTimes="0;0.15;0.55;0.85;1" dur="8s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.15;0.2;0.8;0.85;1" dur="8s" repeatCount="indefinite"/>
+</g>
+<text x="200" y="244" text-anchor="middle" font-family="'Cormorant Garamond','Palatino Linotype','Book Antiqua',Palatino,'URW Palladio L',Georgia,serif" font-size="14" font-style="italic" fill="#D98B6E" opacity="0">alert raised<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.58;0.62;0.8;0.85" dur="8s" repeatCount="indefinite"/></text>
+<text x="32" y="318" font-family="'Cormorant Garamond','Palatino Linotype','Book Antiqua',Palatino,'URW Palladio L',Georgia,serif" font-size="11" letter-spacing="2" fill="#9E9480">NIDS + HIDS  ·  MQTT  ·  IN PRODUCTION</text>
+<rect width="400" height="340" fill="url(#vig)"/>
+<rect width="400" height="340" filter="url(#grain)"/>
+</g>
+<rect x="14" y="14" width="372" height="312" rx="6" fill="none" stroke="#C9A45C" stroke-opacity="0.55" stroke-width="0.9"/>
+<rect x="21" y="21" width="358" height="298" rx="4" fill="none" stroke="#C9A45C" stroke-opacity="0.18" stroke-width="0.6"/>
+<use href="#cn" transform="translate(14 14)"/>
+<use href="#cn" transform="translate(386 14) scale(-1 1)"/>
+<use href="#cn" transform="translate(14 326) scale(1 -1)"/>
+<use href="#cn" transform="translate(386 326) scale(-1 -1)"/>
 </svg>
